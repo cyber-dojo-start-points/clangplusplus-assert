@@ -1,5 +1,5 @@
 {
-  "image_name": "ghcr.io/cyber-dojo-languages/clangplusplus_assert:1d5cb72@sha256:b7753644195c55f3a7a29321fb254a3b53f2e859612b8f0baacbd59c6639edcd",
+  "image_name": "ghcr.io/cyber-dojo-languages/clangplusplus_assert:0452652@sha256:eee3eab8dcfbae63e10925e463f50b17f2c587563f5c2811258e66b4dcde0222",
   "display_name": "C++ (clang++ 23.1.8), assert",
   "language": [
     "C++ (clang++)",
